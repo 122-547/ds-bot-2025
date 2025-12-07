@@ -18,9 +18,9 @@ logging.basicConfig(
 logger = logging.getLogger(__name__)
 
 class DBot:
-    def __init__(self):
+    def __init__(self, settings: Settings):
         try:
-            self._settings = Settings()
+            self._settings = settings
             self._bot = Bot(Config.TOKEN)
             self._dp = Dispatcher(self._bot)
             logger.info("Бот инициализирован успешно")
@@ -39,40 +39,56 @@ class DBot:
         
         @self._dp.message_handler(content_types=["text"]) # чтение сообщения
         async def get_messages(message: aiogram.types.Message):
-            verify = await self._is_url(message) 
-            if verify: # проверка на ссылку
-                url_id = self._settings.get_id(message.text)
-                if url_id:
-                    data = await self._settings.get_data(ids=[url_id], user_id=message.from_user.id)
-                    if data:
-                        if await self._settings.check_track(id=url_id):
-                            exist = True
-                        else:
-                            exist = False
+            await message.answer("Обрабатываю...")
+            user_exist = await self._settings.check_member(message.from_user.id)
+            print(user_exist)
+            if not user_exist:
+                await self._settings.create_user(message.from_user.id)
+            ban = await self._settings.check_ban(id=message.from_user.id)
+            print(ban)
+            if not ban:
+                verify = await self._is_url(message) 
+                print(verify)
+                if verify: # проверка на ссылку
+                    url_id = self._settings.get_id(message.text)
+                    print(url_id)
+                    if url_id:
                         
-                        if not await self._settings.check_ban(id=message.from_user.id):
+                        data = await self._settings.get_data([url_id], message.from_user.id)
+                        if data:
+                            check = await self._settings.check_track(id=url_id)
+                            
+                            if check:
+                            
+                                exist = True
+                            else:
+                                exist = False
+
+                            
                             for track in data:
                                 status = await self._settings.update_tracks(exist=exist, track=track, user_id=message.from_user.id)
+                                
                                 if status:
-                                    await message.answer("Трек принят успешно")
+                                    await message.answer( "Трек принят успешно")
                                 else: 
-                                    
                                     await message.answer("Не удалось добавить трек")
 
-            else:   
-                await message.answer("не подходит по формату, нужна ссылка с яндекс музыки")
-                
-    async def run(self,): 
+                else:   
+                    await message.answer("не подходит по формату, нужна ссылка с яндекс музыки")
+            else:
+                            await message.answer("Вы уже достигли лимита")
+        await self._dp.start_polling()
+    async def run(self): 
         try:
-            await self._bot_process()
-            await self._dp.start_polling()
-            logger.info("Бот запустился успшно")
+            await asyncio.gather(self._settings.init(), self._bot_process())
+            
         except Exception as e:
             logger.error(f"Ошибка запуска бота: {e}")
 
 if __name__ == "__main__":
     try:
-        dbot = DBot()
+        settings = Settings()
+        dbot = DBot(settings)
         asyncio.run(dbot.run())
     except Exception as e:
         logger.error(f"Ошибка запуска бота: {e}")

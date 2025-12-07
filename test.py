@@ -11,9 +11,12 @@
 # # for i in data:  
 # #     print(i)
 # print(data[[i for i in data][0]])
-a = {1:2}
-b = {2:3}
-c = {}
-c.update()
-c.update()
-print(c)
+# a = {1:2}
+# b = {2:3}
+# c = {}
+# c.update()
+# c.update()
+# print(c)
+
+'''надо выбарть t: t +- d = N, N - натуральное число, f(N): количество делителей <= 3'''
+
