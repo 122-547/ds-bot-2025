@@ -187,3 +187,790 @@
 | 2025-12-07 14:09:21,471 | settings | INFO | Результат проверки бана пользователя показал результат: пользователь в бане
 | 2025-12-07 14:09:21,473 | settings | INFO | Подключение возвращено успешно
 | 2025-12-07 14:12:42,574 | aiogram.dispatcher.dispatcher | WARNING | Polling is stopped.
+| 2025-12-07 17:02:08,654 | settings | INFO | Загружен класс настроек
+| 2025-12-07 17:02:08,660 | __main__ | INFO | Бот инициализирован успешно
+| 2025-12-07 17:02:08,669 | aiogram.dispatcher.dispatcher | INFO | Start polling.
+| 2025-12-07 17:02:08,712 | settings | INFO | Инициализация пула подключений завершена удачно
+| 2025-12-07 17:02:09,010 | settings | INFO | API Я.Музыки инициализирован успешно
+| 2025-12-07 17:03:20,957 | asyncio | ERROR | Task exception was never retrieved
+future: <Task finished name='Task-23' coro=<Dispatcher._process_polling_updates() done, defined at C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\dispatcher.py:407> exception=TypeError("_add_track() missing 1 required positional argument: 'message'")>
+Traceback (most recent call last):
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\dispatcher.py", line 415, in _process_polling_updates
+    for responses in itertools.chain.from_iterable(await self.process_updates(updates, fast)):
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\dispatcher.py", line 235, in process_updates
+    return await asyncio.gather(*tasks)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\handler.py", line 117, in notify
+    response = await handler_obj.handler(*args, **partial_data)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\dispatcher.py", line 256, in process_update
+    return await self.message_handlers.notify(update.message)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\handler.py", line 117, in notify
+    response = await handler_obj.handler(*args, **partial_data)
+  File "c:\Users\avlgi\OneDrive\Desktop\projects\ds-bot-2025\main.py", line 75, in get_messages
+    await asyncio.create_task(self._add_track())
+TypeError: _add_track() missing 1 required positional argument: 'message'
+| 2025-12-07 17:04:28,960 | aiogram.dispatcher.dispatcher | WARNING | Polling is stopped.
+| 2025-12-07 17:04:38,306 | settings | INFO | Загружен класс настроек
+| 2025-12-07 17:04:38,312 | __main__ | INFO | Бот инициализирован успешно
+| 2025-12-07 17:04:38,313 | aiogram.dispatcher.dispatcher | INFO | Start polling.
+| 2025-12-07 17:04:38,326 | settings | INFO | Инициализация пула подключений завершена удачно
+| 2025-12-07 17:04:38,618 | settings | INFO | API Я.Музыки инициализирован успешно
+| 2025-12-07 17:05:38,628 | __main__ | INFO | Получено новое сообщение /start
+| 2025-12-07 17:05:38,631 | __main__ | INFO | Получено новое сообщение /start
+| 2025-12-07 17:05:51,475 | __main__ | INFO | Получено новое сообщение /start
+| 2025-12-07 17:06:08,370 | __main__ | INFO | Получено новое сообщение
+| 2025-12-07 17:06:08,454 | settings | INFO | Подключение выдано успешно
+| 2025-12-07 17:06:08,459 | settings | INFO | Результат провреки пользователя показал результат: пользователя не существует
+| 2025-12-07 17:06:08,461 | settings | INFO | Подключение возвращено успешно
+| 2025-12-07 17:06:08,461 | settings | INFO | Подключение выдано успешно
+| 2025-12-07 17:06:08,469 | settings | INFO | Пользователь 1829653229 успешно добавлен в дб
+| 2025-12-07 17:06:08,470 | settings | INFO | Подключение возвращено успешно
+| 2025-12-07 17:06:08,470 | settings | INFO | Подключение выдано успешно
+| 2025-12-07 17:06:08,470 | settings | INFO | Результат проверки бана пользователя показал результат: пользователь не в бане
+| 2025-12-07 17:06:08,470 | settings | INFO | Подключение возвращено успешно
+| 2025-12-07 17:06:08,470 | settings | INFO | ID извлечен успешно
+| 2025-12-07 17:06:08,470 | settings | INFO | API выдано успешно
+| 2025-12-07 17:06:08,530 | settings | INFO | Данные получены и сгруппированы успешно
+| 2025-12-07 17:06:08,531 | settings | INFO | API возвращено успешно
+| 2025-12-07 17:06:08,531 | settings | INFO | Подключение выдано успешно
+| 2025-12-07 17:06:08,531 | settings | INFO | Результат проверки трека показал результат: трека не существует
+| 2025-12-07 17:06:08,532 | settings | INFO | Подключение возвращено успешно
+| 2025-12-07 17:06:08,532 | settings | INFO | Трек добавляется...
+| 2025-12-07 17:06:08,532 | settings | INFO | Подключение выдано успешно
+| 2025-12-07 17:06:08,532 | settings | INFO | Данные извлечены успешно
+| 2025-12-07 17:06:08,540 | root | INFO | Данные пользователя обновлены успешно
+| 2025-12-07 17:06:08,545 | root | INFO | Данные трека обновлены успешно
+| 2025-12-07 17:06:08,545 | settings | INFO | Подключение возвращено успешно
+| 2025-12-07 17:07:01,052 | aiogram.dispatcher.dispatcher | WARNING | Polling is stopped.
+| 2025-12-07 17:10:43,211 | settings | INFO | Загружен класс настроек
+| 2025-12-07 17:10:43,219 | __main__ | INFO | Бот инициализирован успешно
+| 2025-12-07 17:10:43,223 | settings | INFO | Инициализация пула подключений завершена удачно
+| 2025-12-07 17:10:43,465 | settings | INFO | API Я.Музыки инициализирован успешно
+| 2025-12-07 17:10:43,466 | aiogram.dispatcher | INFO | Start polling
+| 2025-12-07 17:10:43,886 | aiogram.dispatcher | INFO | Run polling for bot @ds_2025_yo_bot id=8515814547 - 'Бот без поебот'
+| 2025-12-07 17:10:53,608 | __main__ | INFO | Получено новое сообщение /start
+| 2025-12-07 17:10:53,868 | aiogram.event | INFO | Update id=11541160 is handled. Duration 266 ms by bot id=8515814547
+| 2025-12-07 17:10:59,896 | __main__ | INFO | Получено новое сообщение
+| 2025-12-07 17:10:59,967 | settings | INFO | Подключение выдано успешно
+| 2025-12-07 17:10:59,969 | settings | INFO | Результат провреки пользователя показал результат: пользователь существует
+| 2025-12-07 17:10:59,969 | settings | INFO | Подключение возвращено успешно
+| 2025-12-07 17:10:59,969 | settings | INFO | Подключение выдано успешно
+| 2025-12-07 17:10:59,970 | settings | INFO | Результат проверки бана пользователя показал результат: пользователь не в бане
+| 2025-12-07 17:10:59,971 | settings | INFO | Подключение возвращено успешно
+| 2025-12-07 17:10:59,971 | settings | INFO | ID извлечен успешно
+| 2025-12-07 17:10:59,971 | settings | INFO | API выдано успешно
+| 2025-12-07 17:11:00,026 | settings | INFO | Данные получены и сгруппированы успешно
+| 2025-12-07 17:11:00,026 | settings | INFO | API возвращено успешно
+| 2025-12-07 17:11:00,026 | settings | INFO | Подключение выдано успешно
+| 2025-12-07 17:11:00,026 | settings | INFO | Результат проверки трека показал результат: трек существует
+| 2025-12-07 17:11:00,026 | settings | INFO | Подключение возвращено успешно
+| 2025-12-07 17:11:00,027 | settings | INFO | Трек добавляется...
+| 2025-12-07 17:11:00,027 | settings | INFO | Подключение выдано успешно
+| 2025-12-07 17:11:00,027 | settings | INFO | Данные извлечены успешно
+| 2025-12-07 17:11:00,042 | root | INFO | Данные пользователя обновлены успешно
+| 2025-12-07 17:11:00,049 | root | INFO | Данные трека обновлены успешно
+| 2025-12-07 17:11:00,049 | settings | INFO | Подключение возвращено успешно
+| 2025-12-07 17:11:00,172 | aiogram.event | INFO | Update id=11541161 is handled. Duration 280 ms by bot id=8515814547
+| 2025-12-07 17:11:02,360 | __main__ | INFO | Получено новое сообщение
+| 2025-12-07 17:11:02,492 | settings | INFO | Подключение выдано успешно
+| 2025-12-07 17:11:02,496 | settings | INFO | Результат провреки пользователя показал результат: пользователь существует
+| 2025-12-07 17:11:02,497 | settings | INFO | Подключение возвращено успешно
+| 2025-12-07 17:11:02,497 | settings | INFO | Подключение выдано успешно
+| 2025-12-07 17:11:02,499 | settings | INFO | Результат проверки бана пользователя показал результат: пользователь не в бане
+| 2025-12-07 17:11:02,500 | settings | INFO | Подключение возвращено успешно
+| 2025-12-07 17:11:02,500 | settings | INFO | ID извлечен успешно
+| 2025-12-07 17:11:02,500 | settings | INFO | API выдано успешно
+| 2025-12-07 17:11:02,551 | settings | INFO | Данные получены и сгруппированы успешно
+| 2025-12-07 17:11:02,551 | settings | INFO | API возвращено успешно
+| 2025-12-07 17:11:02,551 | settings | INFO | Подключение выдано успешно
+| 2025-12-07 17:11:02,552 | settings | INFO | Результат проверки трека показал результат: трек существует
+| 2025-12-07 17:11:02,552 | settings | INFO | Подключение возвращено успешно
+| 2025-12-07 17:11:02,552 | settings | INFO | Трек добавляется...
+| 2025-12-07 17:11:02,552 | settings | INFO | Подключение выдано успешно
+| 2025-12-07 17:11:02,552 | settings | INFO | Данные извлечены успешно
+| 2025-12-07 17:11:02,557 | root | INFO | Данные пользователя обновлены успешно
+| 2025-12-07 17:11:02,564 | root | INFO | Данные трека обновлены успешно
+| 2025-12-07 17:11:02,564 | settings | INFO | Подключение возвращено успешно
+| 2025-12-07 17:11:02,744 | aiogram.event | INFO | Update id=11541162 is handled. Duration 391 ms by bot id=8515814547
+| 2025-12-07 17:11:03,593 | __main__ | INFO | Получено новое сообщение
+| 2025-12-07 17:11:03,761 | settings | INFO | Подключение выдано успешно
+| 2025-12-07 17:11:03,763 | settings | INFO | Результат провреки пользователя показал результат: пользователь существует
+| 2025-12-07 17:11:03,765 | settings | INFO | Подключение возвращено успешно
+| 2025-12-07 17:11:03,765 | settings | INFO | Подключение выдано успешно
+| 2025-12-07 17:11:03,767 | settings | INFO | Результат проверки бана пользователя показал результат: пользователь в бане
+| 2025-12-07 17:11:03,768 | settings | INFO | Подключение возвращено успешно
+| 2025-12-07 17:11:03,879 | aiogram.event | INFO | Update id=11541163 is handled. Duration 282 ms by bot id=8515814547
+| 2025-12-07 17:11:04,897 | __main__ | INFO | Получено новое сообщение
+| 2025-12-07 17:11:04,975 | settings | INFO | Подключение выдано успешно
+| 2025-12-07 17:11:04,976 | settings | INFO | Результат провреки пользователя показал результат: пользователь существует
+| 2025-12-07 17:11:04,977 | settings | INFO | Подключение возвращено успешно
+| 2025-12-07 17:11:04,977 | settings | INFO | Подключение выдано успешно
+| 2025-12-07 17:11:04,978 | settings | INFO | Результат проверки бана пользователя показал результат: пользователь в бане
+| 2025-12-07 17:11:04,978 | settings | INFO | Подключение возвращено успешно
+| 2025-12-07 17:11:05,062 | aiogram.event | INFO | Update id=11541164 is handled. Duration 172 ms by bot id=8515814547
+| 2025-12-07 17:11:05,704 | __main__ | INFO | Получено новое сообщение
+| 2025-12-07 17:11:05,786 | settings | INFO | Подключение выдано успешно
+| 2025-12-07 17:11:05,788 | settings | INFO | Результат провреки пользователя показал результат: пользователь существует
+| 2025-12-07 17:11:05,789 | settings | INFO | Подключение возвращено успешно
+| 2025-12-07 17:11:05,789 | settings | INFO | Подключение выдано успешно
+| 2025-12-07 17:11:05,790 | settings | INFO | Результат проверки бана пользователя показал результат: пользователь в бане
+| 2025-12-07 17:11:05,790 | settings | INFO | Подключение возвращено успешно
+| 2025-12-07 17:11:05,897 | aiogram.event | INFO | Update id=11541165 is handled. Duration 186 ms by bot id=8515814547
+| 2025-12-07 17:11:06,386 | __main__ | INFO | Получено новое сообщение
+| 2025-12-07 17:11:06,462 | settings | INFO | Подключение выдано успешно
+| 2025-12-07 17:11:06,465 | settings | INFO | Результат провреки пользователя показал результат: пользователь существует
+| 2025-12-07 17:11:06,466 | settings | INFO | Подключение возвращено успешно
+| 2025-12-07 17:11:06,466 | settings | INFO | Подключение выдано успешно
+| 2025-12-07 17:11:06,467 | settings | INFO | Результат проверки бана пользователя показал результат: пользователь в бане
+| 2025-12-07 17:11:06,467 | settings | INFO | Подключение возвращено успешно
+| 2025-12-07 17:11:06,557 | aiogram.event | INFO | Update id=11541166 is handled. Duration 172 ms by bot id=8515814547
+| 2025-12-07 17:11:07,035 | __main__ | INFO | Получено новое сообщение
+| 2025-12-07 17:11:07,110 | settings | INFO | Подключение выдано успешно
+| 2025-12-07 17:11:07,111 | settings | INFO | Результат провреки пользователя показал результат: пользователь существует
+| 2025-12-07 17:11:07,112 | settings | INFO | Подключение возвращено успешно
+| 2025-12-07 17:11:07,112 | settings | INFO | Подключение выдано успешно
+| 2025-12-07 17:11:07,113 | settings | INFO | Результат проверки бана пользователя показал результат: пользователь в бане
+| 2025-12-07 17:11:07,114 | settings | INFO | Подключение возвращено успешно
+| 2025-12-07 17:11:07,194 | aiogram.event | INFO | Update id=11541167 is handled. Duration 155 ms by bot id=8515814547
+| 2025-12-07 17:11:07,445 | __main__ | INFO | Получено новое сообщение
+| 2025-12-07 17:11:07,523 | settings | INFO | Подключение выдано успешно
+| 2025-12-07 17:11:07,524 | settings | INFO | Результат провреки пользователя показал результат: пользователь существует
+| 2025-12-07 17:11:07,525 | settings | INFO | Подключение возвращено успешно
+| 2025-12-07 17:11:07,525 | settings | INFO | Подключение выдано успешно
+| 2025-12-07 17:11:07,526 | settings | INFO | Результат проверки бана пользователя показал результат: пользователь в бане
+| 2025-12-07 17:11:07,526 | settings | INFO | Подключение возвращено успешно
+| 2025-12-07 17:11:07,628 | aiogram.event | INFO | Update id=11541168 is handled. Duration 188 ms by bot id=8515814547
+| 2025-12-07 17:11:07,783 | __main__ | INFO | Получено новое сообщение
+| 2025-12-07 17:11:07,862 | settings | INFO | Подключение выдано успешно
+| 2025-12-07 17:11:07,863 | settings | INFO | Результат провреки пользователя показал результат: пользователь существует
+| 2025-12-07 17:11:07,863 | settings | INFO | Подключение возвращено успешно
+| 2025-12-07 17:11:07,863 | settings | INFO | Подключение выдано успешно
+| 2025-12-07 17:11:07,864 | settings | INFO | Результат проверки бана пользователя показал результат: пользователь в бане
+| 2025-12-07 17:11:07,865 | settings | INFO | Подключение возвращено успешно
+| 2025-12-07 17:11:07,943 | aiogram.event | INFO | Update id=11541169 is handled. Duration 155 ms by bot id=8515814547
+| 2025-12-07 17:11:08,741 | __main__ | INFO | Получено новое сообщение
+| 2025-12-07 17:11:08,828 | settings | INFO | Подключение выдано успешно
+| 2025-12-07 17:11:08,830 | settings | INFO | Результат провреки пользователя показал результат: пользователь существует
+| 2025-12-07 17:11:08,830 | settings | INFO | Подключение возвращено успешно
+| 2025-12-07 17:11:08,831 | settings | INFO | Подключение выдано успешно
+| 2025-12-07 17:11:08,832 | settings | INFO | Результат проверки бана пользователя показал результат: пользователь в бане
+| 2025-12-07 17:11:08,832 | settings | INFO | Подключение возвращено успешно
+| 2025-12-07 17:11:08,912 | aiogram.event | INFO | Update id=11541170 is handled. Duration 172 ms by bot id=8515814547
+| 2025-12-07 17:11:31,187 | aiogram.dispatcher | INFO | Polling stopped
+| 2025-12-07 17:11:31,187 | aiogram.dispatcher | INFO | Polling stopped for bot @ds_2025_yo_bot id=8515814547 - 'Бот без поебот'
+| 2025-12-09 16:42:55,014 | settings | INFO | Загружен класс настроек
+| 2025-12-09 16:42:55,015 | __main__ | ERROR | Ошибка запуска бота: Keyboards() takes no arguments
+| 2025-12-09 16:43:13,034 | settings | INFO | Загружен класс настроек
+| 2025-12-09 16:43:13,034 | __main__ | ERROR | Ошибка запуска бота: Keyboards() takes no arguments
+| 2025-12-09 16:44:57,204 | settings | INFO | Загружен класс настроек
+| 2025-12-09 16:44:57,204 | __main__ | ERROR | Ошибка запуска бота: Keyboards() takes no arguments
+| 2025-12-09 16:45:10,634 | settings | INFO | Загружен класс настроек
+| 2025-12-09 16:45:10,639 | __main__ | ERROR | Ошибка инициализации бота: 'DBot' object has no attribute 'storage'
+| 2025-12-09 16:45:10,659 | settings | INFO | Инициализация пула подключений завершена удачно
+| 2025-12-09 16:45:10,959 | settings | INFO | API Я.Музыки инициализирован успешно
+| 2025-12-09 16:45:10,960 | __main__ | ERROR | Ошибка запуска бота: 'DBot' object has no attribute '_dp'
+| 2025-12-09 16:47:25,188 | settings | INFO | Загружен класс настроек
+| 2025-12-09 16:47:25,194 | __main__ | ERROR | Ошибка инициализации бота: 'DBot' object has no attribute 'storage'
+| 2025-12-09 16:47:25,199 | settings | INFO | Инициализация пула подключений завершена удачно
+| 2025-12-09 16:47:25,496 | settings | INFO | API Я.Музыки инициализирован успешно
+| 2025-12-09 16:47:25,496 | __main__ | ERROR | Ошибка запуска бота: 'DBot' object has no attribute '_dp'
+| 2025-12-09 16:48:03,212 | settings | INFO | Загружен класс настроек
+| 2025-12-09 16:48:03,236 | __main__ | INFO | Бот инициализирован успешно
+| 2025-12-09 16:48:03,236 | __main__ | ERROR | Ошибка инициализации бота: 'DBot' object has no attribute 'storage'
+| 2025-12-09 16:48:03,249 | settings | INFO | Инициализация пула подключений завершена удачно
+| 2025-12-09 16:48:03,568 | settings | INFO | API Я.Музыки инициализирован успешно
+| 2025-12-09 16:48:03,568 | aiogram.dispatcher | INFO | Start polling
+| 2025-12-09 16:48:03,998 | aiogram.dispatcher | INFO | Run polling for bot @ds_2025_yo_bot id=8515814547 - 'Бот без поебот'
+| 2025-12-09 16:48:04,062 | __main__ | INFO | Получено новое сообщение /start
+| 2025-12-09 16:48:04,062 | __main__ | INFO | Получено новое сообщение /start
+| 2025-12-09 16:48:04,063 | __main__ | INFO | Получено новое сообщение /start
+| 2025-12-09 16:48:04,064 | __main__ | INFO | Получено новое сообщение /start
+| 2025-12-09 16:48:04,255 | aiogram.event | INFO | Update id=11541171 is handled. Duration 188 ms by bot id=8515814547
+| 2025-12-09 16:48:04,279 | aiogram.event | INFO | Update id=11541173 is handled. Duration 219 ms by bot id=8515814547
+| 2025-12-09 16:48:14,451 | aiogram.event | INFO | Update id=11541175 is handled. Duration 31 ms by bot id=8515814547
+| 2025-12-09 16:48:26,826 | settings | INFO | Подключение выдано успешно
+| 2025-12-09 16:48:26,828 | settings | INFO | Подключение возвращено успешно
+| 2025-12-09 16:48:26,828 | aiogram.event | INFO | Update id=11541176 is not handled. Duration 0 ms by bot id=8515814547
+| 2025-12-09 16:48:26,828 | aiogram.event | ERROR | Cause exception while process update id=11541176 by bot id=8515814547
+TypeError: unhashable type: 'slice'
+Traceback (most recent call last):
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\middlewares\error.py", line 25, in __call__
+    return await handler(event, data)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 56, in __call__
+    return await handler(event, data)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\fsm\middleware.py", line 42, in __call__
+    return await handler(event, data)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\event\telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\event\handler.py", line 43, in call
+    return await wrapped()
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\router.py", line 146, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\router.py", line 141, in _wrapped
+    return await self._propagate_event(
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\router.py", line 166, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\event\telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\event\handler.py", line 43, in call
+    return await wrapped()
+  File "c:\Users\avlgi\OneDrive\Desktop\projects\ds-bot-2025\main.py", line 265, in _handler_text
+    await self._methods.vote_list(message)
+  File "c:\Users\avlgi\OneDrive\Desktop\projects\ds-bot-2025\main.py", line 165, in vote_list
+    track_list = self._settings.create_track_list(tracks)
+  File "c:\Users\avlgi\OneDrive\Desktop\projects\ds-bot-2025\settings.py", line 295, in create_track_list
+    for track in tracks[start:start+ll]: # 1. name - authors
+TypeError: unhashable type: 'slice'
+| 2025-12-09 16:49:04,133 | aiogram.event | INFO | Update id=11541174 is not handled. Duration 60063 ms by bot id=8515814547
+| 2025-12-09 16:49:04,134 | aiogram.event | ERROR | Cause exception while process update id=11541174 by bot id=8515814547
+TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+Traceback (most recent call last):
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiohttp\connector.py", line 1283, in _wrap_create_connection
+    return await self._loop.create_connection(*args, **kwargs, sock=sock)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.9_3.9.3568.0_x64__qbz5n2kfra8p0\lib\asyncio\base_events.py", line 1090, in create_connection
+    transport, protocol = await self._create_connection_transport(
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.9_3.9.3568.0_x64__qbz5n2kfra8p0\lib\asyncio\base_events.py", line 1120, in _create_connection_transport
+    await waiter
+ConnectionAbortedError: SSL handshake is taking longer than 60.0 seconds: aborting the connection
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\client\session\aiohttp.py", line 177, in make_request
+    async with session.post(
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiohttp\client.py", line 1488, in __aenter__
+    self._resp: _RetType = await self._coro
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiohttp\client.py", line 770, in _request
+    resp = await handler(req)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiohttp\client.py", line 725, in _connect_and_send_request
+    conn = await self._connector.connect(
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiohttp\connector.py", line 642, in connect
+    proto = await self._create_connection(req, traces, timeout)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiohttp\connector.py", line 1209, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiohttp\connector.py", line 1581, in _create_direct_connection
+    raise last_exc
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiohttp\connector.py", line 1550, in _create_direct_connection
+    transp, proto = await self._wrap_create_connection(
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiohttp\connector.py", line 1291, in _wrap_create_connection
+    raise client_error(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\middlewares\error.py", line 25, in __call__
+    return await handler(event, data)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 56, in __call__
+    return await handler(event, data)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\fsm\middleware.py", line 42, in __call__
+    return await handler(event, data)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\event\telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\event\handler.py", line 43, in call
+    return await wrapped()
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\router.py", line 146, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\router.py", line 141, in _wrapped
+    return await self._propagate_event(
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\router.py", line 166, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\event\telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\event\handler.py", line 43, in call
+    return await wrapped()
+  File "c:\Users\avlgi\OneDrive\Desktop\projects\ds-bot-2025\main.py", line 232, in _start_handler
+    await message.answer("Вы в главном меню, выберите действие:", reply_markup=self._keyboards.main_menu_keyboard())
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\methods\base.py", line 84, in emit
+    return await bot(self)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\client\bot.py", line 485, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\client\session\base.py", line 254, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\client\session\aiohttp.py", line 184, in make_request
+    raise TelegramNetworkError(method=method, message=f"{type(e).__name__}: {e}")
+aiogram.exceptions.TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+| 2025-12-09 16:49:04,440 | aiogram.event | INFO | Update id=11541172 is not handled. Duration 60375 ms by bot id=8515814547
+| 2025-12-09 16:49:04,441 | aiogram.event | ERROR | Cause exception while process update id=11541172 by bot id=8515814547
+TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+Traceback (most recent call last):
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiohttp\connector.py", line 1283, in _wrap_create_connection
+    return await self._loop.create_connection(*args, **kwargs, sock=sock)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.9_3.9.3568.0_x64__qbz5n2kfra8p0\lib\asyncio\base_events.py", line 1090, in create_connection
+    transport, protocol = await self._create_connection_transport(
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.9_3.9.3568.0_x64__qbz5n2kfra8p0\lib\asyncio\base_events.py", line 1120, in _create_connection_transport
+    await waiter
+ConnectionAbortedError: SSL handshake is taking longer than 60.0 seconds: aborting the connection
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\client\session\aiohttp.py", line 177, in make_request
+    async with session.post(
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiohttp\client.py", line 1488, in __aenter__
+    self._resp: _RetType = await self._coro
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiohttp\client.py", line 770, in _request
+    resp = await handler(req)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiohttp\client.py", line 725, in _connect_and_send_request
+    conn = await self._connector.connect(
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiohttp\connector.py", line 642, in connect
+    proto = await self._create_connection(req, traces, timeout)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiohttp\connector.py", line 1209, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiohttp\connector.py", line 1581, in _create_direct_connection
+    raise last_exc
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiohttp\connector.py", line 1550, in _create_direct_connection
+    transp, proto = await self._wrap_create_connection(
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiohttp\connector.py", line 1291, in _wrap_create_connection
+    raise client_error(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\middlewares\error.py", line 25, in __call__
+    return await handler(event, data)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 56, in __call__
+    return await handler(event, data)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\fsm\middleware.py", line 42, in __call__
+    return await handler(event, data)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\event\telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\event\handler.py", line 43, in call
+    return await wrapped()
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\router.py", line 146, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\router.py", line 141, in _wrapped
+    return await self._propagate_event(
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\router.py", line 166, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\event\telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\event\handler.py", line 43, in call
+    return await wrapped()
+  File "c:\Users\avlgi\OneDrive\Desktop\projects\ds-bot-2025\main.py", line 232, in _start_handler
+    await message.answer("Вы в главном меню, выберите действие:", reply_markup=self._keyboards.main_menu_keyboard())
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\methods\base.py", line 84, in emit
+    return await bot(self)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\client\bot.py", line 485, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\client\session\base.py", line 254, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\client\session\aiohttp.py", line 184, in make_request
+    raise TelegramNetworkError(method=method, message=f"{type(e).__name__}: {e}")
+aiogram.exceptions.TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+| 2025-12-09 17:39:03,770 | aiogram.dispatcher | ERROR | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+| 2025-12-09 17:39:03,772 | aiogram.dispatcher | WARNING | Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8515814547)
+| 2025-12-09 17:39:14,930 | aiogram.dispatcher | INFO | Connection established (tryings = 1, bot id = 8515814547)
+| 2025-12-10 11:50:50,871 | settings | INFO | Загружен класс настроек
+| 2025-12-10 11:50:50,881 | __main__ | ERROR | Ошибка запуска бота: __init__() missing 1 required positional argument: 'dp'
+| 2025-12-10 11:55:17,591 | __main__ | ERROR | Ошибка запуска бота: __init__() takes 1 positional argument but 2 were given
+| 2025-12-10 11:56:40,329 | settings | INFO | Загружен класс настроек
+| 2025-12-10 11:56:40,329 | __main__ | ERROR | Ошибка запуска бота: Data must be a dict or dict-like object, got int
+| 2025-12-10 11:57:20,455 | settings | INFO | Загружен класс настроек
+| 2025-12-10 11:57:20,456 | __main__ | ERROR | Ошибка запуска бота1`: Data must be a dict or dict-like object, got int
+| 2025-12-10 12:03:32,766 | settings | INFO | Загружен класс настроек
+| 2025-12-10 12:03:32,768 | __main__ | ERROR | Ошибка запуска бота: 'MainBot' object has no attribute '_settings'
+| 2025-12-10 12:04:08,253 | settings | INFO | Загружен класс настроек
+| 2025-12-10 12:04:08,274 | settings | INFO | Инициализация пула подключений завершена удачно
+| 2025-12-10 12:04:08,537 | settings | INFO | API Я.Музыки инициализирован успешно
+| 2025-12-10 12:04:08,537 | aiogram.dispatcher | INFO | Start polling
+| 2025-12-10 12:05:08,620 | aiogram.dispatcher | INFO | Polling stopped
+| 2025-12-10 12:05:08,886 | __main__ | ERROR | Ошибка запуска бота: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+| 2025-12-10 12:12:34,858 | settings | INFO | Загружен класс настроек
+| 2025-12-10 12:12:34,883 | settings | INFO | Инициализация пула подключений завершена удачно
+| 2025-12-10 12:12:34,963 | settings | INFO | API Я.Музыки инициализирован успешно
+| 2025-12-10 12:12:34,963 | aiogram.dispatcher | INFO | Start polling
+| 2025-12-10 12:13:35,045 | aiogram.dispatcher | INFO | Polling stopped
+| 2025-12-10 12:13:35,307 | __main__ | ERROR | Ошибка запуска бота: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+| 2025-12-10 12:14:36,982 | settings | INFO | Загружен класс настроек
+| 2025-12-10 12:14:36,987 | settings | INFO | Инициализация пула подключений завершена удачно
+| 2025-12-10 12:14:37,027 | settings | INFO | API Я.Музыки инициализирован успешно
+| 2025-12-10 12:14:37,027 | aiogram.dispatcher | INFO | Start polling
+| 2025-12-10 12:15:37,121 | aiogram.dispatcher | INFO | Polling stopped
+| 2025-12-10 12:15:37,385 | __main__ | ERROR | Ошибка запуска бота: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+| 2025-12-10 12:17:34,784 | settings | INFO | Загружен класс настроек
+| 2025-12-10 12:17:34,788 | settings | INFO | Инициализация пула подключений завершена удачно
+| 2025-12-10 12:17:34,829 | settings | INFO | API Я.Музыки инициализирован успешно
+| 2025-12-10 12:17:34,829 | __main__ | INFO | начал регать хандлеры
+| 2025-12-10 12:17:34,829 | __main__ | INFO | закончил регать хандлеры, успех!
+| 2025-12-10 12:17:34,829 | aiogram.dispatcher | INFO | Start polling
+| 2025-12-10 12:18:34,893 | aiogram.dispatcher | INFO | Polling stopped
+| 2025-12-10 12:18:35,159 | __main__ | ERROR | Ошибка запуска бота: HTTP Client says - Request timeout error
+| 2025-12-11 12:36:07,946 | settings | INFO | Загружен класс настроек
+| 2025-12-11 12:36:07,950 | settings | INFO | Инициализация пула подключений завершена удачно
+| 2025-12-11 12:36:08,003 | settings | INFO | API Я.Музыки инициализирован успешно
+| 2025-12-11 12:36:08,003 | __main__ | INFO | начал регать хандлеры
+| 2025-12-11 12:36:08,003 | __main__ | INFO | закончил регать хандлеры, успех!
+| 2025-12-11 12:36:08,003 | aiogram.dispatcher | INFO | Start polling
+| 2025-12-11 12:36:08,440 | aiogram.dispatcher | INFO | Run polling for bot @ds_2025_yo_bot id=8515814547 - 'Бот без поебот'
+| 2025-12-11 12:36:22,047 | aiogram.event | INFO | Update id=11541204 is not handled. Duration 0 ms by bot id=8515814547
+| 2025-12-11 12:36:22,047 | aiogram.event | ERROR | Cause exception while process update id=11541204 by bot id=8515814547
+TypeError: 'coroutine' object is not subscriptable
+Traceback (most recent call last):
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\middlewares\error.py", line 25, in __call__
+    return await handler(event, data)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 56, in __call__
+    return await handler(event, data)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\fsm\middleware.py", line 42, in __call__
+    return await handler(event, data)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\event\telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\event\handler.py", line 43, in call
+    return await wrapped()
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\router.py", line 146, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\router.py", line 141, in _wrapped
+    return await self._propagate_event(
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\router.py", line 166, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\event\telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\event\handler.py", line 43, in call
+    return await wrapped()
+  File "c:\Users\avlgi\OneDrive\Desktop\projects\ds-bot-2025\main2.py", line 238, in _text_handler
+    state = self._storage.get_data("state")[0]
+TypeError: 'coroutine' object is not subscriptable
+| 2025-12-11 12:36:47,929 | aiogram.event | INFO | Update id=11541205 is handled. Duration 0 ms by bot id=8515814547
+| 2025-12-11 12:36:51,606 | settings | INFO | Подключение выдано успешно
+| 2025-12-11 12:36:51,610 | settings | INFO | Подключение возвращено успешно
+| 2025-12-11 12:36:51,611 | aiogram.event | INFO | Update id=11541206 is not handled. Duration 0 ms by bot id=8515814547
+| 2025-12-11 12:36:51,611 | aiogram.event | ERROR | Cause exception while process update id=11541206 by bot id=8515814547
+TypeError: sequence item 0: expected str instance, list found
+Traceback (most recent call last):
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\middlewares\error.py", line 25, in __call__
+    return await handler(event, data)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 56, in __call__
+    return await handler(event, data)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\fsm\middleware.py", line 42, in __call__
+    return await handler(event, data)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\event\telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\event\handler.py", line 43, in call
+    return await wrapped()
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\router.py", line 146, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\router.py", line 141, in _wrapped
+    return await self._propagate_event(
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\router.py", line 166, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\event\telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\event\handler.py", line 43, in call
+    return await wrapped()
+  File "c:\Users\avlgi\OneDrive\Desktop\projects\ds-bot-2025\main2.py", line 225, in _text_handler
+    await self._methods.check_my_votes(message)
+  File "c:\Users\avlgi\OneDrive\Desktop\projects\ds-bot-2025\main2.py", line 155, in check_my_votes
+    result_message = "**ВАШИ ТРЕКИ**\n```" + "\n".join(my_votes) + "```"
+TypeError: sequence item 0: expected str instance, list found
+| 2025-12-11 12:36:54,385 | settings | INFO | Подключение выдано успешно
+| 2025-12-11 12:36:54,386 | settings | INFO | Подключение возвращено успешно
+| 2025-12-11 12:36:54,387 | aiogram.event | INFO | Update id=11541207 is not handled. Duration 0 ms by bot id=8515814547
+| 2025-12-11 12:36:54,387 | aiogram.event | ERROR | Cause exception while process update id=11541207 by bot id=8515814547
+TypeError: string indices must be integers
+Traceback (most recent call last):
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\middlewares\error.py", line 25, in __call__
+    return await handler(event, data)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 56, in __call__
+    return await handler(event, data)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\fsm\middleware.py", line 42, in __call__
+    return await handler(event, data)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\event\telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\event\handler.py", line 43, in call
+    return await wrapped()
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\router.py", line 146, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\router.py", line 141, in _wrapped
+    return await self._propagate_event(
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\router.py", line 166, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\event\telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\event\handler.py", line 43, in call
+    return await wrapped()
+  File "c:\Users\avlgi\OneDrive\Desktop\projects\ds-bot-2025\main2.py", line 228, in _text_handler
+    await self._methods.check_stat(message)
+  File "c:\Users\avlgi\OneDrive\Desktop\projects\ds-bot-2025\main2.py", line 144, in check_stat
+    all_votes = sum([track["votes"] for track in tracks])
+  File "c:\Users\avlgi\OneDrive\Desktop\projects\ds-bot-2025\main2.py", line 144, in <listcomp>
+    all_votes = sum([track["votes"] for track in tracks])
+TypeError: string indices must be integers
+| 2025-12-11 12:36:56,475 | aiogram.event | INFO | Update id=11541208 is handled. Duration 0 ms by bot id=8515814547
+| 2025-12-11 12:36:57,856 | aiogram.event | INFO | Update id=11541209 is handled. Duration 0 ms by bot id=8515814547
+| 2025-12-11 12:37:17,594 | aiogram.event | INFO | Update id=11541210 is not handled. Duration 0 ms by bot id=8515814547
+| 2025-12-11 12:37:17,594 | aiogram.event | ERROR | Cause exception while process update id=11541210 by bot id=8515814547
+TypeError: 'coroutine' object is not subscriptable
+Traceback (most recent call last):
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\middlewares\error.py", line 25, in __call__
+    return await handler(event, data)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 56, in __call__
+    return await handler(event, data)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\fsm\middleware.py", line 42, in __call__
+    return await handler(event, data)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\event\telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\event\handler.py", line 43, in call
+    return await wrapped()
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\router.py", line 146, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\router.py", line 141, in _wrapped
+    return await self._propagate_event(
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\router.py", line 166, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\event\telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\event\handler.py", line 43, in call
+    return await wrapped()
+  File "c:\Users\avlgi\OneDrive\Desktop\projects\ds-bot-2025\main2.py", line 238, in _text_handler
+    state = await self._storage.get_data("state")[0]
+TypeError: 'coroutine' object is not subscriptable
+| 2025-12-11 12:37:33,372 | aiogram.event | INFO | Update id=11541211 is not handled. Duration 0 ms by bot id=8515814547
+| 2025-12-11 12:37:33,373 | aiogram.event | ERROR | Cause exception while process update id=11541211 by bot id=8515814547
+TypeError: 'coroutine' object is not subscriptable
+Traceback (most recent call last):
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\middlewares\error.py", line 25, in __call__
+    return await handler(event, data)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 56, in __call__
+    return await handler(event, data)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\fsm\middleware.py", line 42, in __call__
+    return await handler(event, data)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\event\telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\event\handler.py", line 43, in call
+    return await wrapped()
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\router.py", line 146, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\router.py", line 141, in _wrapped
+    return await self._propagate_event(
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\router.py", line 166, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\event\telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\event\handler.py", line 43, in call
+    return await wrapped()
+  File "c:\Users\avlgi\OneDrive\Desktop\projects\ds-bot-2025\main2.py", line 238, in _text_handler
+    state = await self._storage.get_data("state")[0]
+TypeError: 'coroutine' object is not subscriptable
+| 2025-12-11 12:37:45,021 | aiogram.event | INFO | Update id=11541212 is handled. Duration 0 ms by bot id=8515814547
+| 2025-12-11 12:39:04,741 | aiogram.dispatcher | INFO | Polling stopped
+| 2025-12-11 12:39:04,741 | aiogram.dispatcher | INFO | Polling stopped for bot @ds_2025_yo_bot id=8515814547 - 'Бот без поебот'
+| 2025-12-11 12:39:13,924 | settings | INFO | Загружен класс настроек
+| 2025-12-11 12:39:13,929 | settings | INFO | Инициализация пула подключений завершена удачно
+| 2025-12-11 12:39:13,977 | settings | INFO | API Я.Музыки инициализирован успешно
+| 2025-12-11 12:39:13,978 | __main__ | INFO | начал регать хандлеры
+| 2025-12-11 12:39:13,978 | __main__ | INFO | закончил регать хандлеры, успех!
+| 2025-12-11 12:39:13,978 | aiogram.dispatcher | INFO | Start polling
+| 2025-12-11 12:39:59,982 | aiogram.dispatcher | INFO | Polling stopped
+| 2025-12-11 12:40:27,489 | settings | INFO | Загружен класс настроек
+| 2025-12-11 12:40:27,494 | settings | INFO | Инициализация пула подключений завершена удачно
+| 2025-12-11 12:40:27,548 | settings | INFO | API Я.Музыки инициализирован успешно
+| 2025-12-11 12:40:27,548 | __main__ | INFO | начал регать хандлеры
+| 2025-12-11 12:40:27,548 | __main__ | INFO | закончил регать хандлеры, успех!
+| 2025-12-11 12:40:27,549 | aiogram.dispatcher | INFO | Start polling
+| 2025-12-11 12:41:24,876 | aiogram.dispatcher | INFO | Polling stopped
+| 2025-12-11 13:53:01,542 | settings | INFO | Загружен класс настроек
+| 2025-12-11 13:53:01,542 | __main__ | INFO | Запуск бота...
+| 2025-12-11 13:53:01,584 | settings | INFO | Таблицы в БД созданы/проверены
+| 2025-12-11 13:53:01,587 | settings | INFO | Инициализация пула подключений (5) завершена успешно
+| 2025-12-11 13:53:01,634 | settings | INFO | API Яндекс.Музыки инициализирован успешно
+| 2025-12-11 13:53:01,634 | __main__ | ERROR | Критическая ошибка запуска бота: update_data() missing 1 required positional argument: 'data'
+Traceback (most recent call last):
+  File "c:\Users\avlgi\OneDrive\Desktop\projects\ds-bot-2025\main2.py", line 844, in run
+    await self._methods.set_zero_position()
+  File "c:\Users\avlgi\OneDrive\Desktop\projects\ds-bot-2025\main2.py", line 463, in set_zero_position
+    await self._storage.update_data({0: {"position": 0}})
+TypeError: update_data() missing 1 required positional argument: 'data'
+| 2025-12-11 13:53:01,636 | __main__ | ERROR | Фатальная ошибка: update_data() missing 1 required positional argument: 'data'
+Traceback (most recent call last):
+  File "c:\Users\avlgi\OneDrive\Desktop\projects\ds-bot-2025\main2.py", line 872, in <module>
+    asyncio.run(main_bot.run())
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.9_3.9.3568.0_x64__qbz5n2kfra8p0\lib\asyncio\runners.py", line 44, in run
+    return loop.run_until_complete(main)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.9_3.9.3568.0_x64__qbz5n2kfra8p0\lib\asyncio\base_events.py", line 647, in run_until_complete
+    return future.result()
+  File "c:\Users\avlgi\OneDrive\Desktop\projects\ds-bot-2025\main2.py", line 844, in run
+    await self._methods.set_zero_position()
+  File "c:\Users\avlgi\OneDrive\Desktop\projects\ds-bot-2025\main2.py", line 463, in set_zero_position
+    await self._storage.update_data({0: {"position": 0}})
+TypeError: update_data() missing 1 required positional argument: 'data'
+| 2025-12-11 13:57:12,286 | settings | INFO | Загружен класс настроек
+| 2025-12-11 13:57:12,286 | __main__ | INFO | Запуск бота...
+| 2025-12-11 13:57:12,288 | settings | INFO | Таблицы в БД созданы/проверены
+| 2025-12-11 13:57:12,291 | settings | INFO | Инициализация пула подключений (5) завершена успешно
+| 2025-12-11 13:57:12,341 | settings | INFO | API Яндекс.Музыки инициализирован успешно
+| 2025-12-11 13:57:12,341 | __main__ | INFO | Регистрация обработчиков...
+| 2025-12-11 13:57:12,341 | __main__ | INFO | Обработчики зарегистрированы
+| 2025-12-11 13:57:12,341 | __main__ | INFO | Бот запущен и готов к работе
+| 2025-12-11 13:57:12,341 | aiogram.dispatcher | INFO | Start polling
+| 2025-12-11 13:58:12,431 | aiogram.dispatcher | INFO | Polling stopped
+| 2025-12-11 13:58:12,687 | __main__ | ERROR | Критическая ошибка запуска бота: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+Traceback (most recent call last):
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiohttp\connector.py", line 1283, in _wrap_create_connection
+    return await self._loop.create_connection(*args, **kwargs, sock=sock)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.9_3.9.3568.0_x64__qbz5n2kfra8p0\lib\asyncio\base_events.py", line 1090, in create_connection
+    transport, protocol = await self._create_connection_transport(
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.9_3.9.3568.0_x64__qbz5n2kfra8p0\lib\asyncio\base_events.py", line 1120, in _create_connection_transport
+    await waiter
+ConnectionAbortedError: SSL handshake is taking longer than 60.0 seconds: aborting the connection
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\client\session\aiohttp.py", line 177, in make_request
+    async with session.post(
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiohttp\client.py", line 1488, in __aenter__
+    self._resp: _RetType = await self._coro
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiohttp\client.py", line 770, in _request
+    resp = await handler(req)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiohttp\client.py", line 725, in _connect_and_send_request
+    conn = await self._connector.connect(
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiohttp\connector.py", line 642, in connect
+    proto = await self._create_connection(req, traces, timeout)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiohttp\connector.py", line 1209, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiohttp\connector.py", line 1581, in _create_direct_connection
+    raise last_exc
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiohttp\connector.py", line 1550, in _create_direct_connection
+    transp, proto = await self._wrap_create_connection(
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiohttp\connector.py", line 1291, in _wrap_create_connection
+    raise client_error(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "c:\Users\avlgi\OneDrive\Desktop\projects\ds-bot-2025\main2.py", line 869, in run
+    await self._dp.start_polling(self._bot)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\dispatcher.py", line 591, in start_polling
+    await asyncio.gather(*done)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\dispatcher.py", line 362, in _polling
+    user: User = await bot.me()
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\client\bot.py", line 357, in me
+    self._me = await self.get_me()
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\client\bot.py", line 1797, in get_me
+    return await self(call, request_timeout=request_timeout)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\client\bot.py", line 485, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\client\session\base.py", line 254, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\client\session\aiohttp.py", line 184, in make_request
+    raise TelegramNetworkError(method=method, message=f"{type(e).__name__}: {e}")
+aiogram.exceptions.TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+| 2025-12-11 13:58:12,982 | settings | ERROR | Ошибка при закрытии подключений: 'ClientAsync' object has no attribute 'close'
+| 2025-12-11 13:58:12,983 | __main__ | ERROR | Фатальная ошибка: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+Traceback (most recent call last):
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiohttp\connector.py", line 1283, in _wrap_create_connection
+    return await self._loop.create_connection(*args, **kwargs, sock=sock)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.9_3.9.3568.0_x64__qbz5n2kfra8p0\lib\asyncio\base_events.py", line 1090, in create_connection
+    transport, protocol = await self._create_connection_transport(
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.9_3.9.3568.0_x64__qbz5n2kfra8p0\lib\asyncio\base_events.py", line 1120, in _create_connection_transport
+    await waiter
+ConnectionAbortedError: SSL handshake is taking longer than 60.0 seconds: aborting the connection
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\client\session\aiohttp.py", line 177, in make_request
+    async with session.post(
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiohttp\client.py", line 1488, in __aenter__
+    self._resp: _RetType = await self._coro
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiohttp\client.py", line 770, in _request
+    resp = await handler(req)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiohttp\client.py", line 725, in _connect_and_send_request
+    conn = await self._connector.connect(
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiohttp\connector.py", line 642, in connect
+    proto = await self._create_connection(req, traces, timeout)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiohttp\connector.py", line 1209, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiohttp\connector.py", line 1581, in _create_direct_connection
+    raise last_exc
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiohttp\connector.py", line 1550, in _create_direct_connection
+    transp, proto = await self._wrap_create_connection(
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiohttp\connector.py", line 1291, in _wrap_create_connection
+    raise client_error(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "c:\Users\avlgi\OneDrive\Desktop\projects\ds-bot-2025\main2.py", line 883, in <module>
+    asyncio.run(main_bot.run())
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.9_3.9.3568.0_x64__qbz5n2kfra8p0\lib\asyncio\runners.py", line 44, in run
+    return loop.run_until_complete(main)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.9_3.9.3568.0_x64__qbz5n2kfra8p0\lib\asyncio\base_events.py", line 647, in run_until_complete
+    return future.result()
+  File "c:\Users\avlgi\OneDrive\Desktop\projects\ds-bot-2025\main2.py", line 869, in run
+    await self._dp.start_polling(self._bot)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\dispatcher.py", line 591, in start_polling
+    await asyncio.gather(*done)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\dispatcher\dispatcher.py", line 362, in _polling
+    user: User = await bot.me()
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\client\bot.py", line 357, in me
+    self._me = await self.get_me()
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\client\bot.py", line 1797, in get_me
+    return await self(call, request_timeout=request_timeout)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\client\bot.py", line 485, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\client\session\base.py", line 254, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+  File "C:\Users\avlgi\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\aiogram\client\session\aiohttp.py", line 184, in make_request
+    raise TelegramNetworkError(method=method, message=f"{type(e).__name__}: {e}")
+aiogram.exceptions.TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+| 2025-12-11 14:05:46,174 | __main__ | INFO | Starting bot
+| 2025-12-11 14:05:46,246 | settings | INFO | Yandex.Music client initialized
+| 2025-12-11 14:05:46,246 | aiogram.dispatcher | INFO | Start polling
+| 2025-12-11 14:06:44,837 | aiogram.dispatcher | INFO | Polling stopped
+| 2025-12-11 14:06:45,092 | __main__ | INFO | Bot stopped by user
+| 2025-12-11 14:06:55,513 | __main__ | INFO | Starting bot
+| 2025-12-11 14:06:55,595 | settings | INFO | Yandex.Music client initialized
+| 2025-12-11 14:06:55,595 | aiogram.dispatcher | INFO | Start polling
+| 2025-12-11 14:07:40,022 | aiogram.dispatcher | INFO | Polling stopped
+| 2025-12-11 14:07:40,283 | __main__ | INFO | Bot stopped by user
